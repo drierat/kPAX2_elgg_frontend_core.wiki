@@ -46,7 +46,7 @@ Third, install the kPAX server:
 
 7. In the terminal, execute (one of the following):
 
-`   * If using a remote database server, try something like
+* If using a remote database server, try something like
     
     MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www
 
@@ -66,4 +66,4 @@ Third, install the kPAX server:
 
         or
 
-        /bin/www (directly from the  /server folder)`
+        /bin/www (directly from the  /server folder)
