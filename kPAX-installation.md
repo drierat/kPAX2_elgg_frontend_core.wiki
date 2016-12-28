@@ -2,14 +2,20 @@ If you want to develop new components for kPAX, you can follow the next steps to
 
 **kPAX installation in Ubuntu 16.04 LTS**
 
+First, install the elgg frontend and the needed infrastructure:
+
 1. Download the [kPAX2 elgg frontend core](https://github.com/drierat/kPAX2_elgg_frontend_core/) code.
 
 2. Download the [kPAX2 server](https://github.com/drierat/kPAX2_server/) code.
 
-3. Run the bash script called **InstallElgg1604LTS.sh** found in kPAX2_elgg_frontend_core/install
+3. Run the bash script called **InstallElgg1604LTS.sh** found in kPAX2_elgg_frontend_core/install.
 
-4.
+Second, configure elgg, including the modules in the right order:
 
-5.
+4. Open http://localhost/kPAX2/install.php in a browser and follow the installation wizard.
 
-6.
+5. Now you should see the kPAX (elgg) interface. Go to _Administration_ and start including modules in the following order. Notice that you should have moved the modules from kPAX2_elgg_frontend_core/plugins into the /var/www/html/kpax2/mod directory.
+
+6. The first module to be moved to the top and activated is _Elgg developer tools_. You can configure it in _Develop - Settings_. I uncheck the caches and activate the display of PHP fatal errors, and keep the Warning trace level.
+
+7. 
