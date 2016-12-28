@@ -48,7 +48,7 @@ Third, install the kPAX server:
 
 * If using a remote database server, try something like
     
-    MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www
+        MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www
 
         where
 
@@ -60,7 +60,7 @@ Third, install the kPAX server:
 
 * if using a local database:
 
-    Either run
+        Either run
 
         npm start
 
