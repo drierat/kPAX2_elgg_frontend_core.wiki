@@ -30,4 +30,31 @@ Second, configure elgg, including the modules in the right order:
 
 9. Finally, move the _kPAX_Theme_ module to the **bottom** of the list and activate it.
 
-9. 
+Third, install the kPAX server:
+
+1. Install NodeJs v6.0.0 or higher.
+
+2. Install npm (Node Packege Manager) v3.8.6 or higher
+
+3. Install MongoDB Server (mongod v.2.6.10 or higher, only if you want to work on a local database)
+
+4. Unzip the [kPAX2 server](https://github.com/drierat/kPAX2_server/) file on the installation folder of your choice
+
+5. Move to the /server folder.
+
+6. Run `npm install`. Notice that `npm install` will install automatically all project dependencies.
+
+7. In the terminal, execute (one of the following):
+
+* If using a remote database server, try something like
+    MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www
+        where
+                xxxx is the database pwd
+                readwrite  is the database user
+                ds021462.mlab.com:21462/kpax2 the database of the remote server and 21462 is the connection port.
+
+* if using a local database:
+    Either run
+        npm start
+        or
+        /bin/www (directly from the  /server folder)
