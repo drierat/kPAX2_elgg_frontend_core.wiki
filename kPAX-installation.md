@@ -62,8 +62,8 @@ Third, install the kPAX server:
 
         Either run
 
-        npm start
+                npm start
 
-        or
+                or
 
-        /bin/www (directly from the  /server folder)
+               /bin/www (directly from the  /server folder)
