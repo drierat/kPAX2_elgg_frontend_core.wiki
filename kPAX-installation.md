@@ -12,10 +12,22 @@ First, install the elgg frontend and the needed infrastructure:
 
 Second, configure elgg, including the modules in the right order:
 
-4. Open http://localhost/kPAX2/install.php in a browser and follow the installation wizard.
+1. Open http://localhost/kPAX2/install.php in a browser and follow the installation wizard.
 
-5. Now you should see the kPAX (elgg) interface. Go to _Administration_ and start including modules in the following order. Notice that you should have moved the modules from kPAX2_elgg_frontend_core/plugins into the /var/www/html/kpax2/mod directory.
+2. Now you should see the kPAX (elgg) interface. Go to _Administration_ and start including modules in the following order. Notice that you should have moved the modules from kPAX2_elgg_frontend_core/plugins into the /var/www/html/kpax2/mod directory.
 
-6. The first module to be moved to the top and activated is _Elgg developer tools_. You can configure it in _Develop - Settings_. I uncheck the caches and activate the display of PHP fatal errors, and keep the Warning trace level.
+3. The first module to be moved to the top and activated is _Elgg developer tools_. You can configure it in _Develop - Settings_. I uncheck the caches and activate the display of PHP fatal errors, and keep the Warning trace level.
 
-7. 
+4. The second module to be moved up (to the second position) and activated is _Web services_.
+
+5. The third, _API_admin_. This module will allow us to generate API keys to include some security to kPAX.
+
+6. The fourth, _loginrequired_.
+
+7. The fifth, _HTML5_.
+
+8. The sixth, _kPAX_core_. Notice that this module contains the information about the API keys in the file var/www/html/kpax2/mod/kpax_core/lib/kpaxSrv.php. You should generate a new one from the _API_admin_ module and copy it into the $apikey variable in this file.
+
+9. Finally, move the _kPAX_Theme_ module to the **bottom** of the list and activate it.
+
+9. 
