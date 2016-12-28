@@ -47,14 +47,23 @@ Third, install the kPAX server:
 7. In the terminal, execute (one of the following):
 
 * If using a remote database server, try something like
+    
     MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www
+
         where
+
                 xxxx is the database pwd
+
                 readwrite  is the database user
+
                 ds021462.mlab.com:21462/kpax2 the database of the remote server and 21462 is the connection port.
 
 * if using a local database:
+
     Either run
+
         npm start
+
         or
+
         /bin/www (directly from the  /server folder)
