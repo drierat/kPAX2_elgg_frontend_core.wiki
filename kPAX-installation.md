@@ -48,7 +48,7 @@ Third, install the kPAX server:
 
 * If using a remote database server, try something like
     
-    MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www
+    `MONGODB_URL="mongodb://readwrite:xxxx@ds021462.mlab.com:21462/kpax2" bin/www`
 
   where _xxxx_ is the database password, _readwrite_ is the database user, _ds021462.mlab.com:21462/kpax2_ is the database of the remote server and _21462_ is the connection port.
 
