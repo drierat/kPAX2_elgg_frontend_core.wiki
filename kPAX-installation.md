@@ -52,12 +52,10 @@ Third, install the kPAX server:
 
   where _xxxx_ is the database password, _readwrite_ is the database user, _ds021462.mlab.com:21462/kpax2_ is the database of the remote server and _21462_ is the connection port.
 
-* if using a local database:
+* if using a local database, either run
 
-  Either run
-
-                npm start
+    npm start
 
   or
 
-               /bin/www (directly from the  /server folder)
+    /bin/www (directly from the  /server folder)
