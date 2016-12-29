@@ -54,8 +54,8 @@ Third, install the kPAX server:
 
 * if using a local database, either run
 
-    npm start
+    `npm start`
 
   or
 
-    /bin/www (directly from the  /server folder)
+    `/bin/www (directly from the  /server folder)`
