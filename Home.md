@@ -2,4 +2,4 @@
 
 * list of [plugins](https://github.com/drierat/kPAX2_elgg_frontend_core/wiki/all_plugins)
 
-* [ideas to improve kPAX] - TO DO
+* ideas to improve kPAX - TO DO
